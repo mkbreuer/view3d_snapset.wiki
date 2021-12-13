@@ -24,7 +24,7 @@
 * From there it is also fast to add some single functions to a shortcut or to the quick menu [Q].
 ### 
 ### 
-### Shortcut Menus
+## Shortcut Menus
 ### 
 * Special Menu is the default editor menu with hotkey [W].
 * When enabled it adds a menu to the top or to the bottom of the menu.
@@ -35,9 +35,9 @@
 * Auxiliary Addons are only available in the pie menu
 ### 
 ### 
-## Header Layout
+## 3D View Header 
 ### 
-* Adding Buttons, Menu or Overlay-Panel to the Header
+* Adding Buttons, Menu or Overlay-Panel to the header.
 * The positin of the menu in the header ist depends to the viewing header option.
 * Disable ‘Show Tool Settings’ or ‘Show Menu’ to position it to the header center.
 * Rightclick on a header menu > Header > …Options
