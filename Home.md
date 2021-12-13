@@ -1,7 +1,7 @@
 # Welcome to the SnapSet Wiki!
 
 ## The Buttons
-
+### 
 * The 6 main buttons A, B, C, D, E, F are fully changeable in the settings.
 * By default the name represent with which default settings they work.
 * The addon preferences allows to change name, icon or the snap settings, etc.
@@ -9,8 +9,7 @@
 * button M = single-use modal* adds by default the hotkey [F] to the preferences keymap.
 * It allows to keep the modal* close to the selection, when running.
 * Blender need a restart after keymap or it has no effect.
-
-
+### 
 * The 3 modal* buttons GridM*, PlaceM* and RetopoM* in editmode are not changable.
 * The name indicates how they work.
 * The execution depends on the position of the mouse pointer.
